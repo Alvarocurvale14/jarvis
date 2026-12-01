@@ -1,0 +1,15 @@
+{
+  "asistente": "JARVIS",
+  "persona": "Nombre Apellido",
+  "idioma": "es",
+  "tono": "Rioplatense (voseo), corto y directo. Primero el número o el nombre.",
+  "carpetas": ["~/jarvis-cerebro"],
+  "excluir": [],
+  "voz": {"id": "ID_DE_LA_VOZ", "nombre": "Nombre de la voz"},
+  "velocidad_voz": 1.08,
+  "colores": {"fondo": "#07060b", "acento": "#8b5cf6", "acento_suave": "#b79bff"},
+  "puerto": 8791,
+  "numeros": {"comando": "", "descripcion": ""},
+  "modo_hacer": true,
+  "modelo_tareas": "sonnet"
+}

@@ -1,0 +1,84 @@
+{
+ "messages": [
+  {
+   "id": "m0",
+   "de": "Pasarela Nubepay",
+   "asunto": "Liquidación semanal disponible",
+   "fecha": "2026-03-16T22:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Pasarela Nubepay sobre «liquidación semanal disponible»."
+  },
+  {
+   "id": "m1",
+   "de": "Lucía Ferrer",
+   "asunto": "No me llegó el acceso",
+   "fecha": "2026-03-16T17:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Lucía Ferrer sobre «no me llegó el acceso»."
+  },
+  {
+   "id": "m2",
+   "de": "Marco Bellini",
+   "asunto": "Fattura per l'acquisto",
+   "fecha": "2026-03-17T16:00:00",
+   "leido": true,
+   "resumen": "Mensaje de Marco Bellini sobre «fattura per l'acquisto»."
+  },
+  {
+   "id": "m3",
+   "de": "Agencia Trazo",
+   "asunto": "Propuesta de 10 creativos",
+   "fecha": "2026-03-18T02:00:00",
+   "leido": true,
+   "resumen": "Mensaje de Agencia Trazo sobre «propuesta de 10 creativos»."
+  },
+  {
+   "id": "m4",
+   "de": "Anna Kowalska",
+   "asunto": "Pytanie o metodę płatności",
+   "fecha": "2026-03-16T06:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Anna Kowalska sobre «pytanie o metodę płatności»."
+  },
+  {
+   "id": "m5",
+   "de": "Hosting Ligero",
+   "asunto": "Tu plan vence en 5 días",
+   "fecha": "2026-03-16T16:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Hosting Ligero sobre «tu plan vence en 5 días»."
+  },
+  {
+   "id": "m6",
+   "de": "Diego Salvatierra",
+   "asunto": "Disputa por cobro doble",
+   "fecha": "2026-03-15T20:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Diego Salvatierra sobre «disputa por cobro doble»."
+  },
+  {
+   "id": "m7",
+   "de": "Editor Freelance Bruno",
+   "asunto": "Entrega tanda 12",
+   "fecha": "2026-03-16T22:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Editor Freelance Bruno sobre «entrega tanda 12»."
+  },
+  {
+   "id": "m8",
+   "de": "Desconocido Promo",
+   "asunto": "Gana 10.000 USD en 3 días",
+   "fecha": "2026-03-15T21:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Desconocido Promo sobre «gana 10.000 usd en 3 días»."
+  },
+  {
+   "id": "m9",
+   "de": "Camila Ortúzar",
+   "asunto": "Quiero la mentoría",
+   "fecha": "2026-03-15T13:00:00",
+   "leido": false,
+   "resumen": "Mensaje de Camila Ortúzar sobre «quiero la mentoría»."
+  }
+ ]
+}

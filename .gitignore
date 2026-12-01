@@ -1,0 +1,9 @@
+# lo personal de cada persona: nunca se sube
+.env
+mi/
+data/real/
+data/cache/
+memory/real/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,94 @@
+{
+ "events": [
+  {
+   "inicio": "2026-03-17T18:00:00",
+   "fin": "2026-03-17T18:45:00",
+   "titulo": "Revisión de campañas",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-17T19:00:00",
+   "fin": "2026-03-17T19:45:00",
+   "titulo": "Conciliar reembolsos",
+   "lugar": "Oficina"
+  },
+  {
+   "inicio": "2026-03-17T19:00:00",
+   "fin": "2026-03-17T19:30:00",
+   "titulo": "Llamada con Agencia Trazo",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-18T15:00:00",
+   "fin": "2026-03-18T15:30:00",
+   "titulo": "Pago a Hosting Ligero",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-19T14:00:00",
+   "fin": "2026-03-19T14:30:00",
+   "titulo": "Reunión con Editor Freelance Bruno",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-19T17:00:00",
+   "fin": "2026-03-19T17:45:00",
+   "titulo": "Revisión de campañas",
+   "lugar": ""
+  },
+  {
+   "inicio": "2026-03-19T18:00:00",
+   "fin": "2026-03-19T18:30:00",
+   "titulo": "Grabar hooks nuevos",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-20T16:00:00",
+   "fin": "2026-03-20T17:00:00",
+   "titulo": "Pago a Hosting Ligero",
+   "lugar": "Oficina"
+  },
+  {
+   "inicio": "2026-03-20T17:00:00",
+   "fin": "2026-03-20T17:45:00",
+   "titulo": "Conciliar reembolsos",
+   "lugar": "Oficina"
+  },
+  {
+   "inicio": "2026-03-21T10:00:00",
+   "fin": "2026-03-21T11:00:00",
+   "titulo": "Revisión de campañas",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-21T12:00:00",
+   "fin": "2026-03-21T13:00:00",
+   "titulo": "Conciliar reembolsos",
+   "lugar": ""
+  },
+  {
+   "inicio": "2026-03-21T17:00:00",
+   "fin": "2026-03-21T17:30:00",
+   "titulo": "Conciliar reembolsos",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-22T08:00:00",
+   "fin": "2026-03-22T08:30:00",
+   "titulo": "Llamada con Agencia Trazo",
+   "lugar": "Meet"
+  },
+  {
+   "inicio": "2026-03-23T17:00:00",
+   "fin": "2026-03-23T17:45:00",
+   "titulo": "Mentoría grupal",
+   "lugar": "Oficina"
+  },
+  {
+   "inicio": "2026-03-24T08:00:00",
+   "fin": "2026-03-24T09:00:00",
+   "titulo": "Mentoría grupal",
+   "lugar": "Oficina"
+  }
+ ]
+}

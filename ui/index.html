@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JARVIS</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/tema.css">
+</head>
+<body>
+<canvas id="map"></canvas>
+<div id="loading">CARGANDO EL MAPA…<span id="loadingInfo"></span></div>
+
+<div class="top">
+  <span class="pill" id="pMode"><span class="dot"></span><span>—</span></span>
+  <span class="pill" id="pVault"><span class="dot"></span><span>mapa</span></span>
+  <span class="pill" id="pBrain"><span class="dot"></span><span>cerebro</span></span>
+  <span class="pill" id="pVoice"><span class="dot"></span><span>voz</span></span>
+  <span class="pill" id="pMic"><span class="dot"></span><span>micrófono</span></span>
+</div>
+<div id="toast"></div>
+
+<aside class="side left">
+  <section class="card" id="note">
+    <h3><span id="noteType">nota</span><button id="noteClose" title="Cerrar">✕</button></h3>
+    <div class="path" id="notePath"></div>
+    <div class="body" id="noteBody"></div>
+    <div class="chips" id="noteNeighbors"></div>
+  </section>
+  <section class="card" id="top">
+    <h3><span>Más conectadas</span><span id="topCount"></span></h3>
+    <ul class="list" id="topList"></ul>
+    <details id="skipped"><summary></summary><ul></ul></details>
+  </section>
+</aside>
+
+<aside class="side right">
+  <section class="card" id="reactorCard">
+    <canvas id="reactor" width="500" height="500"></canvas>
+    <div id="reactorState">en espera</div>
+    <div id="timing"></div>
+  </section>
+  <section class="card" id="tareasCard" style="display:none">
+    <h3><span>Tareas</span><span id="tareasCount"></span></h3>
+    <ul class="list" id="tareasList"></ul>
+  </section>
+  <section class="card" id="filters" style="overflow:auto">
+    <h3><span>Tipos</span><button id="filtersAll">todos</button></h3>
+    <ul class="list" id="filterList"></ul>
+  </section>
+</aside>
+
+<section class="card" id="answer">
+  <button id="ansClose" title="Cerrar (Esc)" style="float:right;background:none;border:0;color:var(--faint);cursor:pointer">✕</button>
+  <div class="you" id="ansYou"></div>
+  <div class="say" id="ansSay"></div>
+  <div class="detail" id="ansDetail"></div>
+  <div class="meta" id="ansMeta"></div>
+</section>
+
+<div id="live"><canvas id="bars" width="280" height="52"></canvas><span id="liveSecs">0,0 s</span></div>
+
+<form class="bar" id="bar" autocomplete="off">
+  <button type="button" class="btn" id="bMic" title="Micrófono (Espacio)">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+  </button>
+  <input id="q" placeholder="Preguntame algo…" />
+  <button type="submit" class="btn primary" id="bSend">Enviar</button>
+  <span class="sep"></span>
+  <button type="button" class="btn" id="bMute" title="Silenciar la voz">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4zM16 9a4 4 0 0 1 0 6"/></svg>
+  </button>
+  <button type="button" class="btn" id="bDay">Parte del día</button>
+  <button type="button" class="btn" id="bPlan">Plan</button>
+  <button type="button" class="btn" id="bMem">Memoria</button>
+</form>
+
+<script src="/acento.js"></script>
+<script src="/graph.js"></script>
+<script src="/app.js"></script>
+<script src="/voice.js"></script>
+</body>
+</html>
